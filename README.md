@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 # 🤖 RickBot 2.0
@@ -64,7 +66,7 @@ pip install -r requirements.txt
 
 #### 4. **Set up environment variables**
 
-Create a `.env` file in the project root:
+Create a `.env` file in the same directory as `app.py`:
 
 ```env
 DISCORD_TOKEN=your_bot_token_here
