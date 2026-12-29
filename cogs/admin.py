@@ -732,6 +732,8 @@ class Admin(commands.Cog):
         Supports: 10s, 5m, 1h, 2d
         """
         duration = duration.strip().lower()
+        if not duration:
+            return None
 
         # Extract number and unit
         if duration[-1] in ["s", "m", "h", "d"]:
